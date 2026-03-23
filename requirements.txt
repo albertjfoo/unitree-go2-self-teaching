@@ -1,0 +1,10 @@
+# Unitree Go2 SDK (Python bindings)
+unitree_sdk2py
+
+# Core dependencies
+numpy>=1.24.0
+cyclonedds>=0.10.0      # DDS middleware used by unitree_sdk2
+
+# Utility
+python-dotenv>=1.0.0    # For config via .env files
+rich>=13.0.0            # Pretty terminal output
